@@ -1,9 +1,10 @@
-2026/06/10-13:16:15.199 1a5c Reusing MANIFEST C:\Users\User\Documents\suno-mcp\suno_chrome_profile\Default\Local Storage\leveldb/MANIFEST-000001
-2026/06/10-13:16:15.204 1a5c Recovering log #14
-2026/06/10-13:16:15.206 1a5c Level-0 table #17: started
-2026/06/10-13:16:15.213 1a5c Level-0 table #17: 251610 bytes OK
-2026/06/10-13:16:15.214 1a5c Recovering log #16
-2026/06/10-13:16:15.216 1a5c Reusing old log C:\Users\User\Documents\suno-mcp\suno_chrome_profile\Default\Local Storage\leveldb/000016.log 
-2026/06/10-13:16:15.221 1a5c Delete type=0 #14
-2026/06/10-13:16:23.470 1a5c Level-0 table #19: started
-2026/06/10-13:16:23.492 1a5c Level-0 table #19: 251825 bytes OK
+2026/06/11-13:44:59.568 780 Reusing MANIFEST C:\Users\User\Documents\suno-mcp\suno_chrome_profile\Default\Local Storage\leveldb/MANIFEST-000001
+2026/06/11-13:44:59.572 780 Recovering log #58
+2026/06/11-13:44:59.574 780 Level-0 table #62: started
+2026/06/11-13:44:59.582 780 Level-0 table #62: 253623 bytes OK
+2026/06/11-13:44:59.582 780 Recovering log #62
+2026/06/11-13:44:59.584 780 Reusing old log C:\Users\User\Documents\suno-mcp\suno_chrome_profile\Default\Local Storage\leveldb/000062.log 
+2026/06/11-13:44:59.587 780 Delete type=0 #58
+2026/06/11-13:44:59.587 780 Delete type=2 #63
+2026/06/11-13:45:03.274 4604 Level-0 table #64: started
+2026/06/11-13:45:03.304 4604 Level-0 table #64: 252820 bytes OK
